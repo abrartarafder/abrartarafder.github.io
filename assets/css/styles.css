@@ -1,5 +1,6 @@
 :root {
     --orange:#ff8317;
+    --orange-text:#ff8317;
     --slate:#333b51;
     --bg:#faf9f6;
     --surface:#fff;
@@ -26,6 +27,7 @@ body {
     line-height:1.7
 }
 :root.dark-mode {
+    --orange-text:var(--orange);
     --bg:#181e2b;
     --surface:#222a3b;
     --ink:#f3f2ee;
@@ -485,6 +487,9 @@ a:focus-visible,button:focus-visible {
 #experience .about__profession:last-child,.volunteer .about__profession:last-child {
     color:var(--muted);
     font-size:11px
+}
+:is(#experience,#community) .skills__box--current > :is(.skills__subtitle,.about__profession) {
+    color:var(--orange-text)
 }
 .volunteer {
     padding-top:0
